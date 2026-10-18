@@ -9,6 +9,12 @@
 ![](https://nirzak-streak-stats.vercel.app/?user=Bhavyagautam08&theme=blue-green&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Bhavyagautam08&theme=blue-green&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Bhavyagautam08&theme=2077&animation=draw&name=Bhavya+Gautam)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Bhavyagautam08&theme=2077&animation=draw)
+![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Bhavyagautam08&theme=2077&animation=draw)
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Bhavyagautam08&theme=2077&animation=draw)
+![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Bhavyagautam08&theme=2077&animation=draw&utcOffset=0)
+
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=Bhavyagautam08&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
