@@ -168,9 +168,6 @@ I'm a Computer Science undergraduate at IIIT Nagpur building full-stack and AI-p
 
 <div align="center">
 
-<a href="https://github.com/Bhavyagautam08"><img alt="GitHub stats for Bhavyagautam08: commits, pull requests, issues and stars" src="https://github-readme-stats.vercel.app/api?username=Bhavyagautam08&show_icons=true&hide_rank=true&hide_border=false&border_radius=8&bg_color=0d1117&title_color=67e8f9&text_color=c9d1d9&icon_color=22d3ee&border_color=21262d" height="165"></a>
-<a href="https://github.com/Bhavyagautam08?tab=repositories"><img alt="Most used programming languages across Bhavyagautam08's repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhavyagautam08&layout=compact&langs_count=6&hide_border=false&border_radius=8&bg_color=0d1117&title_color=67e8f9&text_color=c9d1d9&border_color=21262d" height="165"></a>
-
 <a href="https://github.com/Bhavyagautam08"><img alt="Contribution streak and total contributions for Bhavyagautam08" src="https://streak-stats.demolab.com/?user=Bhavyagautam08&background=0D1117&border=21262D&stroke=21262D&ring=22D3EE&fire=22D3EE&currStreakNum=C9D1D9&currStreakLabel=67E8F9&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E&hide_border=false&border_radius=8"></a>
 
 </div>
